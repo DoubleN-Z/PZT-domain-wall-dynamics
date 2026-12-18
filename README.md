@@ -49,4 +49,3 @@ Download the three zip files from Zenodo (doi.org/10.5281/zenodo.23320089). The 
 
 - Committed results use the raw `.ibw` files: 20 nm pixels for HH, 16 nm for CC and DD. HH is averaged to 40 nm for the forecasts.
 - Grain outlines were traced by hand on topography (`POLY` and `POLY2` in `pipeline.py`).
-- Claude was used as a coding and writing assistant.
