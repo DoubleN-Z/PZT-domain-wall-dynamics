@@ -1,6 +1,7 @@
 # Ferroelastic Lamellae and Anisotropic Ferroelectric Domain-Wall Motion in PZT Ceramics
 
 ML for Microscopy Hackathon 2026, Challenge 2.1
+https://github.com/KalininGroup/2026_ML_for_Microscopy/tree/main/2.%20Physics%20Discovery/2.1%20Physics%20of%20Ferroelectric%20Domain%20Dynamics
 
 Team: CatMat/Nannan Zhang
 
