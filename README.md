@@ -2,9 +2,11 @@
 
 ML for Microscopy Hackathon 2026, Challenge 2.1
 
-Team:CatMat.Nannan Zhang
+Team: CatMat/Nannan Zhang
 
 Time-resolved PFM data of PZT ceramics are converted into maps of when each pixel switched, and used to measure how the direction of domain-wall motion relates to the existing ferroelastic lamellae.
+
+![Main figure](results/main_figure.png)
 
 ## Key results
 
@@ -15,13 +17,17 @@ Time-resolved PFM data of PZT ceramics are converted into maps of when each pixe
 - **Kinetics:** in HH, more than 99% of the switched area grows from existing domains. In grain A, median arrest is 53 min across lamellae and 12 min along them; grain B shows no significant difference.
 - **Prediction (exploratory):** lamella direction alone lowers the 8-scan forecast error by 21% from scans 27 and 30. Earlier forecasts do not improve.
 
+The full report is in [report.pdf](report.pdf).
+
 ## Model
 
 The signed response is $S=A\cos(\varphi-\varphi_0)$. For an unswitched pixel touching a wall, the switching probability $p$ per scan follows
 
-$$\operatorname{logit}p=\beta_0+\beta_1\cos2\theta+\beta_2\sin2\theta+\beta_3d+\beta_4e^{-g/\ell}+\beta_5\ln n$$
+```math
+\ln\frac{p}{1-p}=\beta_0+\beta_1\cos 2\theta+\beta_2\sin 2\theta+\beta_3 d+\beta_4 e^{-g/\ell}+\beta_5\ln n
+```
 
-Here $\theta$ is the wall normal, $d$ the distance to switched material, $g$ the distance to the grain boundary ($\ell$ = 0.5 µm) and $n$ the scan number. The odds ratio is $\exp(2\sqrt{\beta_1^2+\beta_2^2})$.
+Here $\theta$ is the wall normal, $d$ the distance to switched material, $g$ the distance to the grain boundary ($\ell$ = 0.5 µm) and $n$ the scan number. The odds ratio is $e^{2B}$, where $B^2=\beta_1^2+\beta_2^2$.
 
 ## Run
 
