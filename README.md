@@ -2,11 +2,9 @@
 
 ML for Microscopy Hackathon 2026, Challenge 2.1
 
-_[Team member names]_
+Team:CatMat.Nannan Zhang
 
 Time-resolved PFM data of PZT ceramics are converted into maps of when each pixel switched, and used to measure how the direction of domain-wall motion relates to the existing ferroelastic lamellae.
-
-![Main figure](results/main_figure.png)
 
 ## Key results
 
@@ -16,8 +14,6 @@ Time-resolved PFM data of PZT ceramics are converted into maps of when each pixe
 - **Counterexample:** as DD returns from -19.5 V to 0 V, one grain favours a direction 40° from its lamellae.
 - **Kinetics:** in HH, more than 99% of the switched area grows from existing domains. In grain A, median arrest is 53 min across lamellae and 12 min along them; grain B shows no significant difference.
 - **Prediction (exploratory):** lamella direction alone lowers the 8-scan forecast error by 21% from scans 27 and 30. Earlier forecasts do not improve.
-
-The full report is in [report.pdf](report.pdf).
 
 ## Model
 
